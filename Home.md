@@ -56,3 +56,28 @@ if (myHand == 'paper' && this.enemyHand == 'rock') {
   this.result = 'かち!';
 }
 ```
+
+## CSSアニメーション
+```
+.animation {
+  animation-name: img;
+  animation-duration: 0.3s;
+  animation-iteration-count: infinite;
+  opacity: 0;
+}
+
+@keyframes img {
+  0% {
+    opacity: 0;
+  }
+  25% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+```
+
+## グーチョキパーを連続的に表示
+`animation-delay` をチョキに0.1s, パーに0.2sで指定した
